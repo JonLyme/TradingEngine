@@ -8,7 +8,7 @@ without asking anyone.
 
 **Start with [`notebooks/walkthrough.ipynb`](notebooks/walkthrough.ipynb).** It is
 the narrative version of everything below, with the charts, and it renders on
-GitHub without needing to run anything. If you would rather click than read,
+GitHub without needing to run anything. If you would rather click than read,s
 `docker compose up console` puts [the same decisions](#the-console) in a
 browser on port 8000.
 
